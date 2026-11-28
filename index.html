@@ -359,7 +359,8 @@ footer a{
   .map-layer svg{animation:none!important}
   .compass{opacity:.22}
 }
-#work-heading, #contact-heading { margin-bottom: 1rem; }
+#work-heading, #approach-heading, #contact-heading { margin-bottom: 1rem; }
+#approach .panel p + p { margin-top: 1rem; }
 .company-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 #contact a { color: var(--accent); overflow-wrap: anywhere; }
 footer p { margin-top: .35rem; }
@@ -440,7 +441,7 @@ footer p { margin-top: .35rem; }
     <section class="hero" aria-labelledby="company-heading">
       <div class="hero-card">
         <h1 id="company-heading">Software development for <span class="gradient-text">travel and tourism</span></h1>
-        <p class="lede">Open Road Technologies Ltd is an independent UK software company. We design and develop mobile software that helps people plan journeys and explore destinations.</p>
+        <p class="lede">Open Road Technologies Ltd is an independent UK software company. We design and develop mobile software that helps people plan journeys and explore destinations. Our work brings together mobile engineering, digital mapping and the clear presentation of visitor information. We focus on practical questions travellers face, from deciding where to go and what to see to finding useful information once they arrive.</p>
         <div class="actions">
           <a class="btn primary" href="#contact">Contact us</a>
           <a class="btn secondary" href="#work">What we do</a>
@@ -453,19 +454,27 @@ footer p { margin-top: .35rem; }
       <div class="panel-grid company-grid">
         <article class="panel">
           <h3>Mobile software development</h3>
-          <p>We design, build and test software for iOS and Android. Our work includes digital mapping, location-aware features and offline access for travellers visiting places with limited mobile coverage.</p>
+          <p>We design, build and test software for iOS and Android. That includes deciding how information should be organised on a small screen, building map-based interfaces and testing how they behave on different devices. We use location-aware features to make information relevant to where someone is and build offline access for situations where mobile coverage is limited.</p>
         </article>
         <article class="panel">
           <h3>Destination collaboration</h3>
-          <p>We’re interested in working with tourism teams, attractions and local organisations to understand their visitor priorities. That might mean helping people discover lesser-known places, making it easier to plan a visit or understanding where visitors choose to spend their time.</p>
+          <p>We’re interested in working with tourism teams, attractions and local organisations to understand their visitor priorities. Local knowledge can help us identify what people need before they arrive and which places, activities or visitor facilities are easy to overlook. We welcome conversations about making information easier to find, helping visitors plan their time and understanding where they choose to spend it.</p>
         </article>
+      </div>
+    </section>
+
+    <section class="section" id="approach" aria-labelledby="approach-heading">
+      <div class="panel">
+        <h2 id="approach-heading">How we develop software</h2>
+        <p>We start by identifying what a traveller needs to do and what information they need at each step. We build and test the interface on mobile devices, paying particular attention to whether maps and text are easy to read and whether essential information remains available when connectivity drops.</p>
+        <p>We also consider how information will be maintained over time. Places, activities and practical visitor details can change, so we design the software and its content tools together. This helps keep information organised and makes it easier to review and update.</p>
       </div>
     </section>
 
     <section class="section" id="contact" aria-labelledby="contact-heading">
       <div class="panel">
         <h2 id="contact-heading">Contact Open Road Technologies</h2>
-        <p>For company enquiries or to discuss working together, email <a href="mailto:hello@openroadtechnologies.co.uk">hello@openroadtechnologies.co.uk</a>.</p>
+        <p>We welcome enquiries about our software development work and conversations with organisations involved in travel and tourism. If you have a project or visitor priority in mind, email <a href="mailto:hello@openroadtechnologies.co.uk">hello@openroadtechnologies.co.uk</a>.</p>
       </div>
     </section>
   </main>
