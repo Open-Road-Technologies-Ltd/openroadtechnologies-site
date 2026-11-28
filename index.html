@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Open Road Technologies Ltd is an independent UK software company developing mobile software for travel and tourism.">
 <title>Open Road Technologies Ltd</title>
 <style>
 :root{
@@ -358,6 +359,13 @@ footer a{
   .map-layer svg{animation:none!important}
   .compass{opacity:.22}
 }
+#work-heading, #contact-heading { margin-bottom: 1rem; }
+.company-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+#contact a { color: var(--accent); overflow-wrap: anywhere; }
+footer p { margin-top: .35rem; }
+@media (max-width: 720px) {
+  .company-grid { grid-template-columns: 1fr; }
+}
 </style>
 </head>
 <div class="map-layer" aria-hidden="true">
@@ -428,42 +436,47 @@ footer a{
     <div class="status">UK Software Company</div>
   </header>
 
-  <main class="hero">
-    <section class="hero-card">
-      <div class="kicker"><span></span> Independent software studio</div>
-      <h1>Technology for <span class="gradient-text">the journey ahead</span></h1>
-      <p class="lede">
-        Open Road Technologies Ltd builds thoughtful digital products for people who move,
-        explore and experience the world beyond the screen.
-      </p>
-      <div class="actions">
-        <a class="btn primary" href="mailto:hello@openroadtechnologies.co.uk">hello@openroadtechnologies.co.uk</a>
-        <a class="btn secondary" href="#work">What we do</a>
-        <a class="btn secondary" href="/app/">Explore the Open Road app</a>
+  <main>
+    <section class="hero" aria-labelledby="company-heading">
+      <div class="hero-card">
+        <h1 id="company-heading">Software development for <span class="gradient-text">travel and tourism</span></h1>
+        <p class="lede">Open Road Technologies Ltd is an independent UK software company. We design and develop mobile software that helps people plan journeys and explore destinations.</p>
+        <div class="actions">
+          <a class="btn primary" href="#contact">Contact us</a>
+          <a class="btn secondary" href="#work">What we do</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="work" aria-labelledby="work-heading">
+      <h2 id="work-heading">What we do</h2>
+      <div class="panel-grid company-grid">
+        <article class="panel">
+          <h3>Mobile software development</h3>
+          <p>We design, build and test software for iOS and Android. Our work includes digital mapping, location-aware features and offline access for travellers visiting places with limited mobile coverage.</p>
+        </article>
+        <article class="panel">
+          <h3>Destination collaboration</h3>
+          <p>We’re interested in working with tourism teams, attractions and local organisations to understand their visitor priorities. That might mean helping people discover lesser-known places, making it easier to plan a visit or understanding where visitors choose to spend their time.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="panel">
+        <h2 id="contact-heading">Contact Open Road Technologies</h2>
+        <p>For company enquiries or to discuss working together, email <a href="mailto:hello@openroadtechnologies.co.uk">hello@openroadtechnologies.co.uk</a>.</p>
       </div>
     </section>
   </main>
-
-  <section class="section" id="work">
-    <div class="panel-grid">
-      <article class="panel">
-        <h3>Discover</h3>
-        <p>Every journey contains stories, knowledge and opportunities that often go unnoticed. We build technology that brings them to the surface.</p>
-      </article>
-      <article class="panel">
-        <h3>Navigate</h3>
-        <p>Movement should feel simple. Whether travelling across a country or exploring somewhere new, information should arrive naturally and at the right moment.</p>
-      </article>
-      <article class="panel">
-        <h3>Experience</h3>
-        <p>We create location-aware products that transform how people explore, learn and travel.</p>
-      </article>
-    </div>
-  </section>
 </div>
 
 <footer>
-  <div>Open Road Technologies Ltd</div>
+  <div>
+    <strong>Open Road Technologies Ltd</strong>
+    <p>Registered in England and Wales. Company number 17257875.</p>
+    <p>Registered office: 71–75 Shelton Street, Covent Garden, London, WC2H 9JQ.</p>
+  </div>
   <a href="mailto:hello@openroadtechnologies.co.uk">hello@openroadtechnologies.co.uk</a>
 </footer>
 
